@@ -1,0 +1,23 @@
+src/devices/src/virtio/net/worker.rs
+  5e8e708d8428ada6 287-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "8e9d85db82c131dfb1dc1f39af9c12ebb07e5be0",
+  "prompts": {
+    "5e8e708d8428ada6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "98019d62-e120-4c3b-8818-c04f27c4bed6",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "anh nguyen",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 4,
+      "accepted_lines": 4,
+      "overriden_lines": 0
+    }
+  }
+}
